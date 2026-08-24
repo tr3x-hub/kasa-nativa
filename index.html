@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <script>document.documentElement.classList.add("js");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Kasa Nativa · Cabañas prefabricadas inspiradas en el origen</title>
+  <meta name="description" content="Kasa Nativa diseña y construye cabañas campestres prefabricadas. Estilo minimalista inspirado en los tipis de culturas prehispánicas. Cotiza tu cabaña." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#inicio" class="nav-brand" aria-label="Kasa Nativa, inicio">
+        <img class="brand-mark" src="assets/logo-kasa.png" alt="Logo de Kasa Nativa" width="40" height="40" />
+        <span class="brand-text">
+          KASA <em>NATIVA</em>
+          <small>Tiny House</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#ventajas">Ventajas</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn-primary nav-cta">Cotizar cabaña</a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav-menu" id="nav-menu" hidden>
+      <nav aria-label="Móvil">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#ventajas">Ventajas</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto" class="btn btn-primary btn-block">Cotizar cabaña</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio" tabindex="-1">
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="" fetchpriority="high" />
+        <div class="hero-shade"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow">Cabañas prefabricadas · Diseño y construcción</p>
+        <h1 class="hero-title">
+          <span>Volver a lo natural,</span>
+          <span>a lo nuestro,</span>
+          <span>al origen.</span>
+        </h1>
+        <p class="hero-sub">
+          Cabañas campestres prefabricadas con estética minimalista inspirada en los tipis de las culturas prehispánicas. Espacios que protegen y cuentan una historia.
+        </p>
+        <div class="hero-actions">
+          <a href="#modelos" class="btn btn-primary btn-lg">Ver modelos</a>
+          <a href="#contacto" class="btn btn-ghost btn-lg">Cotizar mi cabaña</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>5</strong> modelos</li>
+          <li><strong>17.5–24.5</strong> m²</li>
+          <li><strong>100%</strong> prefabricada</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== NOSOTROS ===== -->
+    <section class="section nosotros" id="nosotros">
+      <div class="container nosotros-grid">
+        <div class="nosotros-copy reveal">
+          <p class="eyebrow">Nosotros</p>
+          <h2 class="h2">Un homenaje a la sabiduría y simplicidad de la vida nativa.</h2>
+          <p class="lead">
+            Somos una empresa dedicada al diseño y construcción de cabañas campestres prefabricadas. Creamos soluciones a las necesidades del cliente y de su espacio o terreno.
+          </p>
+          <p>
+            Nuestro concepto se basa en innovar con materiales resistentes y estilos minimalistas, basados en los tipis de culturas prehispánicas, adaptándolos a la actualidad. Buscamos, a través de nuestro producto, crear una experiencia para nuestros clientes y ofrecerles la manera más cómoda de disfrutar de la naturaleza.
+          </p>
+          <p class="nosotros-filosofia">
+            Escuchamos tu terreno, valoramos tu idea y construimos un espacio que evoque el espíritu de libertad y la conexión con nuestros ancestros.
+          </p>
+        </div>
+        <figure class="nosotros-media reveal">
+          <img src="assets/interior-origen.jpg" alt="Interior de una cabaña Kasa Nativa con estructura de madera y vista al exterior" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== QUÉ ES PREFABRICADA ===== -->
+    <section class="section prefab">
+      <div class="container prefab-grid">
+        <figure class="prefab-media reveal">
+          <img src="assets/cabana-origen.jpg" alt="Cabaña Kasa Nativa modelo Origen con grandes ventanales y jacuzzi" loading="lazy" />
+        </figure>
+        <div class="prefab-copy reveal">
+          <p class="eyebrow">¿Qué es una cabaña prefabricada?</p>
+          <h2 class="h2">Construida en fábrica, montada en tu terreno.</h2>
+          <p class="lead">
+            Una cabaña prefabricada se construye en fábrica y luego se transporta y monta en el lugar de destino.
+          </p>
+          <ul class="check-list">
+            <li>Fabricada en secciones y ensamblada en sitio.</li>
+            <li>Menos residuos y menor impacto ambiental.</li>
+            <li>Plazos más cortos que la construcción tradicional.</li>
+            <li>Nos adaptamos a cualquier método constructivo.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MODELOS ===== -->
+    <section class="section modelos" id="modelos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Conoce nuestros</p>
+          <h2 class="h2">Tipos de cabañas</h2>
+          <p class="section-sub">Cada modelo se adapta a tu terreno y a tu forma de vivir. Todos incluyen cocina y baño completo.</p>
+        </div>
+
+        <div class="modelos-list">
+          <article class="modelo reveal">
+            <div class="modelo-media">
+              <img src="assets/cabana-origen.jpg" alt="Cabaña Origen" loading="lazy" />
+            </div>
+            <div class="modelo-body">
+              <div class="modelo-head">
+                <h3>Origen</h3>
+                <span class="modelo-medida">21 m²</span>
+              </div>
+              <p class="modelo-medidas">6 m × 3.50 m</p>
+              <ul class="modelo-feats">
+                <li>2 recámaras</li>
+                <li>Cocina</li>
+                <li>Baño completo</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="modelo reveal">
+            <div class="modelo-media">
+              <img src="assets/cabana-cuadrada1.jpg" alt="Cabaña Cuadrada 1'1" loading="lazy" />
+            </div>
+            <div class="modelo-body">
+              <div class="modelo-head">
+                <h3>Cuadrada 1'1</h3>
+                <span class="modelo-medida">21 m²</span>
+              </div>
+              <p class="modelo-medidas">6 m × 3.50 m</p>
+              <ul class="modelo-feats">
+                <li>Recámara Queen size</li>
+                <li>Baño completo</li>
+                <li>Cocina</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="modelo reveal">
+            <div class="modelo-media">
+              <img src="assets/cabana-cuadrada2.jpg" alt="Cabaña Cuadrada 2'1" loading="lazy" />
+            </div>
+            <div class="modelo-body">
+              <div class="modelo-head">
+                <h3>Cuadrada 2'1</h3>
+                <span class="modelo-medida">24.5 m²</span>
+              </div>
+              <p class="modelo-medidas">7 m × 3.50 m</p>
+              <ul class="modelo-feats">
+                <li>Recámara Queen size</li>
+                <li>Baño completo</li>
+                <li>Cocina</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="modelo reveal">
+            <div class="modelo-media">
+              <img src="assets/cabana-alpina.jpg" alt="Cabaña Alpina" loading="lazy" />
+            </div>
+            <div class="modelo-body">
+              <div class="modelo-head">
+                <h3>Alpina</h3>
+                <span class="modelo-medida">17.5 m²</span>
+              </div>
+              <p class="modelo-medidas">3.50 m × 5 m</p>
+              <ul class="modelo-feats">
+                <li>Cocina</li>
+                <li>Baño completo</li>
+                <li>1 cama matrimonial</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="modelo reveal">
+            <div class="modelo-media">
+              <img src="assets/cabana-tr.jpg" alt="Cabaña TR" loading="lazy" />
+            </div>
+            <div class="modelo-body">
+              <div class="modelo-head">
+                <h3>TR</h3>
+                <span class="modelo-medida">17.5 m²</span>
+              </div>
+              <p class="modelo-medidas">3.50 m × 5 m</p>
+              <ul class="modelo-feats">
+                <li>Recámara matrimonial</li>
+                <li>Baño completo</li>
+                <li>Cocina</li>
+                <li>Tapanco cama individual</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VENTAJAS ===== -->
+    <section class="section ventajas" id="ventajas">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Ventajas</p>
+          <h2 class="h2">Construir simple, vivir en conexión.</h2>
+        </div>
+
+        <div class="ventajas-grid">
+          <article class="ventaja reveal">
+            <span class="ventaja-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 8v13h16V8L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 21v-6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Sostenibilidad</h3>
+            <p>Diseñadas para ser ecológicas y energéticamente eficientes. La construcción en fábrica reduce residuos y contaminación.</p>
+          </article>
+
+          <article class="ventaja reveal">
+            <span class="ventaja-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v10M9.5 9.5h5M9.5 13h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Ahorro económico</h3>
+            <p>Más económica que la construcción tradicional gracias a la estandarización de materiales y procesos de producción.</p>
+          </article>
+
+          <article class="ventaja reveal">
+            <span class="ventaja-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 17h16M6 17V9l6-4 6 4v8" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 17v-4h4v4" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Flexibilidad y personalización</h3>
+            <p>Gran cantidad de opciones de diseño para crear una vivienda adaptada a tus necesidades y estilo personal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MATERIALES ===== -->
+    <section class="section materiales">
+      <div class="container materiales-inner">
+        <div class="materiales-copy reveal">
+          <p class="eyebrow">Materiales y acabados</p>
+          <h2 class="h2">Resistentes por naturaleza.</h2>
+          <p class="lead">Nuestros productos están pensados para durar y convivir con su entorno:</p>
+          <ul class="check-list">
+            <li>Resistentes al agua.</li>
+            <li>Adaptables a cambios climáticos.</li>
+            <li>Resistentes a termitas.</li>
+            <li>Amigables con el medio ambiente.</li>
+            <li>De bajo mantenimiento.</li>
+          </ul>
+        </div>
+        <figure class="materiales-media reveal">
+          <img src="assets/interior-alpina.jpg" alt="Detalle interior de cabaña Kasa Nativa: baño y dormitorio de madera" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== INSTAGRAM ===== -->
+    <section class="section instagram" id="instagram">
+      <div class="container">
+        <div class="section-head insta-head">
+          <p class="eyebrow">Síguenos</p>
+          <h2 class="h2">Vive la experiencia <span class="insta-handle">@kasa.nativa</span></h2>
+          <p class="section-sub">Proyectos reales, cabañas terminadas y detalles de construcción.</p>
+        </div>
+
+        <div class="carousel" id="carousel">
+          <div class="carousel-track" id="carousel-track">
+            <figure class="carousel-slide"><img src="assets/cabana-origen.jpg" alt="Cabaña Origen con jacuzzi en su deck" loading="lazy" /></figure>
+            <figure class="carousel-slide"><img src="assets/interior-cuadrada2.jpg" alt="Interior de la cabaña Cuadrada 2'1: dormitorio con televisor y ventanal" loading="lazy" /></figure>
+            <figure class="carousel-slide"><img src="assets/cabana-cuadrada1.jpg" alt="Cabaña Cuadrada 1'1 al atardecer" loading="lazy" /></figure>
+            <figure class="carousel-slide"><img src="assets/interior-tr.jpg" alt="Interior de la cabaña TR con tapanco y ventanal al bosque" loading="lazy" /></figure>
+            <figure class="carousel-slide"><img src="assets/cabana-cuadrada2.jpg" alt="Cabaña Cuadrada 2'1 entre la naturaleza" loading="lazy" /></figure>
+            <figure class="carousel-slide"><img src="assets/interior-cuadrada1.jpg" alt="Interior de la cabaña Cuadrada 1'1 con puerta al atardecer" loading="lazy" /></figure>
+            <figure class="carousel-slide"><img src="assets/cabana-alpina.jpg" alt="Cabaña Alpina junto al bosque" loading="lazy" /></figure>
+            <figure class="carousel-slide"><img src="assets/cabana-tr.jpg" alt="Cabaña TR al atardecer" loading="lazy" /></figure>
+          </div>
+
+          <button class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Foto anterior">‹</button>
+          <button class="carousel-btn carousel-next" id="carousel-next" aria-label="Foto siguiente">›</button>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots" aria-label="Fotos"></div>
+
+        <div class="insta-cta reveal">
+          <a class="btn btn-primary btn-lg" href="https://www.instagram.com/kasa.nativa" target="_blank" rel="noopener">
+            Seguir en Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq">
+      <div class="container faq-inner">
+        <div class="faq-head reveal">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 class="h2">Antes de cotizar.</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>¿Qué es una cabaña prefabricada?</summary>
+            <p>Es una cabaña construida en fábrica en secciones, que luego se transporta y ensambla en tu terreno para formar la estructura completa. Esto reduce tiempos, residuos y costos frente a la construcción tradicional.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cuánto tarda en montarse?</summary>
+            <p>Al fabricarse en secciones, el montaje en sitio es mucho más rápido que una obra tradicional. El tiempo exacto depende del modelo y de las condiciones del terreno; al cotizar te damos el plazo estimado.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Se adaptan a cualquier terreno?</summary>
+            <p>Sí. Nos adaptamos a cualquier método constructivo y a las necesidades de cada cliente y de su espacio o terreno. La valoración inicial nos permite recomendar el modelo y la preparación ideal.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué materiales utilizan?</summary>
+            <p>Materiales resistentes al agua, adaptables a cambios climáticos, resistentes a termitas, amigables con el medio ambiente y de bajo mantenimiento, con acabados minimalistas.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Puedo personalizar mi cabaña?</summary>
+            <p>Sí. Ofrecemos gran cantidad de opciones de diseño y personalización para crear una vivienda adaptada a tus necesidades y estilo personal.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo cotizo mi cabaña?</summary>
+            <p>Contáctanos por WhatsApp o correo. Armamos tu cabaña a tus necesidades: escuchamos tu idea, revisamos tu terreno y te damos una cotización a la medida.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section class="section contacto" id="contacto">
+      <div class="container contacto-inner">
+        <div class="contacto-copy reveal">
+          <p class="eyebrow">Contáctanos</p>
+          <h2 class="h2">Cotiza tu cabaña.</h2>
+          <p class="lead">Cuéntanos tu proyecto: terreno, uso y modelo que te gusta. Armamos tu cabaña a tus necesidades.</p>
+        </div>
+        <div class="contacto-actions reveal">
+          <a class="btn btn-primary btn-lg" href="https://wa.me/523781211513" target="_blank" rel="noopener">
+            Cotizar por WhatsApp · 378 121 1513
+          </a>
+          <a class="btn btn-ghost btn-lg" href="https://wa.me/523781073370" target="_blank" rel="noopener">
+            WhatsApp alterno · 378 107 3370
+          </a>
+          <a class="btn btn-ghost btn-lg" href="mailto:kasanativa24@gmail.com">
+            Escríbenos · kasanativa24@gmail.com
+          </a>
+        </div>
+        <p class="contacto-ig">Instagram: <a href="https://instagram.com/kasa.nativa" target="_blank" rel="noopener">@kasa.nativa</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#inicio" class="footer-brand">
+        <img class="brand-mark" src="assets/logo-kasa.png" alt="Logo de Kasa Nativa" width="36" height="36" />
+        <span>KASA <em>NATIVA</em></span>
+      </a>
+      <p>© <span id="year"></span> Kasa Nativa · Cabañas prefabricadas. Hecho en México.</p>
+      <nav class="footer-links" aria-label="Pie">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Logs y temporales
+*.log
+*.tmp
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
